@@ -1,3 +1,4 @@
+import java.util.ArrayList;
 public class Main {
 
    public static void main(String []args) {
@@ -18,6 +19,29 @@ int parser2 = Integer.parseInt(stringyNums2);
 System.out.println(parser);
 System.out.println(parser2);
 
+//4.8 Arraylists
+//arrayList is a Re-sizabke collection
+//you can add or remove items
+//ArrayList is MUTABLE from change during run
+ArrayList<String> todo = new ArrayList<String>();
+//for numbers must use WRAPPER classes instead of Primitives
+ArrayList<integer> = new ArrayList<integer>();
+ArrayList<doubList> = new ArrayList<Double>();
 
+int numTasks = ToDo.size
+System.out.println("Number of items in the To Do list" + numTasks);
+
+//list.add(obj) appends the obj to end of list
+//returns a boolean but thats not important
+
+toDo.add("buy");
+toDo.add("Finish reading");
+toDo.add("gamble away life savings");
+
+System.out.println("number of items after adding" + toDo.size);
+System.out.println(toDo);
+
+toDo.add("israel");
+System.out.println(toDo);
    }
 }
