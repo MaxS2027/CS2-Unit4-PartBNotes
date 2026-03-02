@@ -15,6 +15,7 @@ System.out.println(Integer.MIN_VALUE);
 System.out.println(Integer.MAX_VALUE);
 String stringyNums = "9.0";
 double parser = Double.parseDouble(stringyNums);
+String stringyNums2 = "90";
 int parser2 = Integer.parseInt(stringyNums2);
 System.out.println(parser);
 System.out.println(parser2);
@@ -25,10 +26,10 @@ System.out.println(parser2);
 //ArrayList is MUTABLE from change during run
 ArrayList<String> todo = new ArrayList<String>();
 //for numbers must use WRAPPER classes instead of Primitives
-ArrayList<integer> = new ArrayList<integer>();
-ArrayList<doubList> = new ArrayList<Double>();
+ArrayList<Integer>  IntList = new ArrayList<Integer>();
+ArrayList<Double> Doublist= new ArrayList<Double>();
 
-int numTasks = ToDo.size
+int numTasks = ToDo.size();
 System.out.println("Number of items in the To Do list" + numTasks);
 
 //list.add(obj) appends the obj to end of list
@@ -36,7 +37,7 @@ System.out.println("Number of items in the To Do list" + numTasks);
 
 toDo.add("buy food");
 toDo.add("Finish reading");
-toDo.add("gamble away life savings");
+toDo.add("go to house");
 
 System.out.println("number of items after adding" + toDo.size);
 System.out.println(toDo);
@@ -45,7 +46,7 @@ toDo.add("israel");
 System.out.println(toDo);
 String firstItem = toDo.get(0);
 System.out.println("Do this first" + firstItem);
-String replaceItem = toDo,set("finish HW");
+String replaceItem = toDo.set("finish HW");
 System.out.println(toDo);
 System.out.println("We replaced" + replaceItem);
 
@@ -55,5 +56,22 @@ System.out.println("We replaced" + replaceItem);
 String removedItem = toDo.remove(1);
 System.out.println(toDo);
 System.out.println("we removed the item:" + removedItem);
-   }
+// 4.9 traversals
+
+ArrayList<Integer> scores = new ArrayList<Integer>();
+scores.add(22);
+scores.add(45);
+scores.add(78);
+System.out.println(scores);
+
+for( Integer currentScores: scores    ){
+   System.out.println("test scores" + currentScore);
+   double sum = 0;
+
+}
+for(Integer score: scores){
+   sum = sum + score; // OR sum<= score
+   System.out.println("test avg" + sum);
+}
+      }
 }
