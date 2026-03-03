@@ -72,6 +72,33 @@ for( Integer currentScores: scores    ){
 for(Integer score: scores){
    sum = sum + score; // OR sum<= score
    System.out.println("test avg" + sum);
+
+   for(int i = 0; i   <= scores.size; i++){
+      //get item at current index
+      int currentItem = scores.get(i);
+      int curveScore = currentItem +100;
+      scores.set(i, curveScore); //replace item
+      System.out.println(scores);
+
+
+
+   }
+   ArrayList<String> groceries = new ArrayList<String>;
+groceries.add("banana");
+groceries.add("apples");
+groceries.add("pizza");
+groceries.add("cheese");
+boolean.found = false;
+int index = 0;
+while(index < groceries.sizes()){
+   if("cheese".equals(groceries.get(index))){
+      groceries.removeindex;
+      found = true;
+   }
+   else{
+      +;
+   }
+}
 }
       }
 }
